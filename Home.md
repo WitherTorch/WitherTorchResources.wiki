@@ -1,1 +1,1 @@
-Welcome to the WitherTorchResources wiki!
+Welcome to the WitherTorch wiki!

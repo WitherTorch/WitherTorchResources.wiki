@@ -1,1 +1,1 @@
-Welcome to the WitherTorch wiki!
+這裡是 WitherTorch 的技術支援 Wiki!

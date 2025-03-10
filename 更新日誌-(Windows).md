@@ -89,7 +89,7 @@
   - 增加實體IP位址的取得來源，使整個實體IP位址檢測功能更加穩定
   - 在網路窗格的右鍵選單當中加入 "複製網卡的閘道 IP 位址" 選項，用於複製所檢視網卡的閘道 IP 位址 (通常是路由器或分享器的 IP 位址)
   - 將中文(簡體)語言檔案內的"介面"一詞替換為"界面"
-  - 更新 :withertorch_core: **WT核心**
+  - 更新 [**WitherTorch.Core**](https://github.com/WitherTorch/WitherTorch.Core)
     - 將解析 JSON 所使用的套件從 `Newtonsoft.Json` 套件替換成 `System.Text.Json`
     - 重寫 `CachedDownloadClient` 類別，使其程式碼更加易讀
     - 重寫設定檔案類別，並解決設定檔案儲存時有可能使原始設定消失的問題
@@ -99,7 +99,7 @@
     - 重新設計伺服器的安裝流程，現在伺服器實作類別不再主導伺服器安裝，而是生成並傳回 `InstallTask` 物件之後交由呼叫端處理
     - 由於移除了 `Server<T>`，不再需要通過慢速的"反射"方式來驗證伺服器類型，故核心運行效率也隨之提高
     - 重構部分與伺服器操作相關的底層程式碼
-  - 因應 [**WitherTorch.Core**](https://github.com/WitherTorch/WitherTorch.Core) 的變化，重寫伺服器安裝介面、模組包伺服器安裝介面和部分伺服器列表元件的程式碼
+  - 因應 WitherTorch.Core 的變化，重寫伺服器安裝介面、模組包伺服器安裝介面和部分伺服器列表元件的程式碼
   - 介面渲染引擎更新
     - 在"純色"視窗材質當中使用更加有效率的 "翻轉模型" 交換鍊進行界面渲染 (僅限 Windows 8 以上作業系統)
     - 提高渲染效率，並使其更加貼合 Concrete UI 內設定的目標幀率

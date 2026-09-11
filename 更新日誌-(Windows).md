@@ -43,7 +43,7 @@
 ### 1.8.4 (2026/08/28)
 - 更新 ~~**Concrete UI**~~/**ShioUI** 框架 (50)
   - 版本號升級至 2.1
-  - 更名成 [**ShioUI**](https://github.com/new1271/ShioUI)，將框架與 **:withertorch_windows: WitherTorch 介面**分離並移出 WitherTorch 體系
+  - 更名成 [**ShioUI**](https://github.com/new1271/ShioUI)，將框架與 WitherTorch 介面分離並移出 WitherTorch 體系
   - 優化滑鼠移動時的 CPU 消耗 (2% -> 0.5%)
   - 加入更加完整的容器式UI架構，以提高架構完整性
   - 加入元件列表的快照機制，以優化性能
